@@ -13,12 +13,21 @@
 - 🧠 I write **clean, robust, secure-by-default** code: well-tested, bug-free, scalable and easy to review.
 - 🌱 Exploring **AI-assisted engineering with Claude Code**: teaching agents to work the way a senior engineer does.
 
-### 🧬 Featured project
+### 🚀 Featured projects
 
 <table>
   <tr>
-    <td>
-      <a href="https://github.com/ManarArabi/clone-me"><b>clone-me</b></a>: an open-source Claude skill that learns to <b>code and review like you</b>.<br /><br />
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManarArabi/support-samurai"><b>⚔️ support-samurai</b></a>: an open-source Claude skill that <b>guards your team's Slack support channel</b>.<br /><br />
+      🧭 Triages dev questions and routes them to the right person<br />
+      🔎 Checks every answer against the code, tickets and read-only data<br />
+      ✍️ Drafts replies you approve, never sends on its own by default<br />
+      📜 Keeps a playbook that learns from your corrections<br /><br />
+      <a href="https://github.com/ManarArabi/support-samurai"><img src="https://img.shields.io/badge/View%20on%20GitHub-2563EB?style=flat-square&logo=github&logoColor=white" alt="View on GitHub" /></a>
+      <img src="https://img.shields.io/badge/license-MIT-16a34a?style=flat-square" alt="MIT license" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManarArabi/clone-me"><b>🧬 clone-me</b></a>: an open-source Claude skill that learns to <b>code and review like you</b>.<br /><br />
       🔍 Learns from your commits and PR review comments<br />
       👂 Turns every correction into a rule, even silent edits<br />
       🕵️ Reviews PRs the way you would, and stops flagging what you call "too picky"<br />
