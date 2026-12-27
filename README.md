@@ -2,9 +2,9 @@
 <p align="center"><b>Senior Backend Developer</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manar-arabi-124268120/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/dealapp-sa"><img src="https://img.shields.io/badge/@dealapp--sa-111827?style=for-the-badge&logo=github&logoColor=white" alt="dealapp-sa" /></a>
-  <img src="https://img.shields.io/badge/Egypt-111827?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Egypt" />
+  <a href="https://www.linkedin.com/in/manar-arabi-124268120/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://github.com/dealapp-sa"><img src="assets/badges/dealapp.svg" alt="dealapp-sa" /></a>
+  <img src="assets/badges/egypt.svg" alt="Egypt" />
 </p>
 
 ### 👋 About me
@@ -23,8 +23,8 @@
       🔎 Checks every answer against the code, tickets and read-only data<br />
       ✍️ Drafts replies you approve, never sends on its own by default<br />
       📜 Keeps a playbook that learns from your corrections<br /><br />
-      <a href="https://github.com/ManarArabi/support-samurai"><img src="https://img.shields.io/badge/View%20on%20GitHub-2563EB?style=flat-square&logo=github&logoColor=white" alt="View on GitHub" /></a>
-      <img src="https://img.shields.io/badge/license-MIT-16a34a?style=flat-square" alt="MIT license" />
+      <a href="https://github.com/ManarArabi/support-samurai"><img src="assets/badges/view-on-github.svg" alt="View on GitHub" /></a>
+      <img src="assets/badges/license-mit.svg" alt="MIT license" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ManarArabi/clone-me"><b>🧬 clone-me</b></a>: an open-source Claude skill that learns to <b>code and review like you</b>.<br /><br />
@@ -32,8 +32,8 @@
       👂 Turns every correction into a rule, even silent edits<br />
       🕵️ Reviews PRs the way you would, and stops flagging what you call "too picky"<br />
       🛡️ Copies your style, never your shortcuts<br /><br />
-      <a href="https://github.com/ManarArabi/clone-me"><img src="https://img.shields.io/badge/View%20on%20GitHub-2563EB?style=flat-square&logo=github&logoColor=white" alt="View on GitHub" /></a>
-      <img src="https://img.shields.io/badge/license-MIT-16a34a?style=flat-square" alt="MIT license" />
+      <a href="https://github.com/ManarArabi/clone-me"><img src="assets/badges/view-on-github.svg" alt="View on GitHub" /></a>
+      <img src="assets/badges/license-mit.svg" alt="MIT license" />
     </td>
   </tr>
 </table>
